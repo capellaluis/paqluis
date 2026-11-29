@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://capellaluis.github.io/paqluis/sitemap.xml
