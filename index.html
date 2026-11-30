@@ -1,18 +1,3 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://capellaluis.github.io/paqluis/sitemap.xml
-
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://capellaluis.github.io/paqluis/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-</urlset>
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -23,26 +8,10 @@ Sitemap: https://capellaluis.github.io/paqluis/sitemap.xml
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#5A0000">
 <link rel="canonical" href="https://capellaluis.github.io/paqluis/">
-<link rel="icon" href="/paqluis/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="48x48" href="/paqluis/favicon-48x48.png?v=2">
-<link rel="icon" type="image/png" sizes="192x192" href="/paqluis/favicon-192x192.png?v=2">>
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png?v=2">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="PAQ’LUIS">
-<meta property="og:locale" content="es_AR">
-<meta property="og:title" content="Tequeños venezolanos y chicha artesanal | PAQ’LUIS">
-<meta property="og:description" content="Tequeños venezolanos, chicha artesanal, papas fritas y combos con Pepsi. Elegí tu pedido y escribinos por WhatsApp. PAQ’LUIS, Buenos Aires.">
-<meta property="og:url" content="https://capellaluis.github.io/paqluis/">
-<meta property="og:image" content="https://capellaluis.github.io/paqluis/og-imagen.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Tequeños venezolanos y chicha artesanal de PAQ’LUIS">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tequeños venezolanos y chicha artesanal | PAQ’LUIS">
-<meta name="twitter:description" content="Tequeños venezolanos, chicha artesanal, papas fritas y combos con Pepsi. Elegí tu pedido y escribinos por WhatsApp. PAQ’LUIS, Buenos Aires.">
-<meta name="twitter:image" content="https://capellaluis.github.io/paqluis/og-imagen.jpg">
-<!-- Google Search Console: cuando tengas el código, pegá acá la etiqueta que te da Google, por ejemplo:
-     <meta name="google-site-verification" content="TU_CODIGO"> -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FoodEstablishment","name":"PAQ’LUIS","description":"Tequeños venezolanos, chicha artesanal, papas fritas y combos.","url":"https://capellaluis.github.io/paqluis/","image":"https://capellaluis.github.io/paqluis/og-imagen.jpg","logo":"https://capellaluis.github.io/paqluis/favicon-192x192.png","telephone":"+5491125418450","servesCuisine":["Tequeños venezolanos","Chicha artesanal","Papas fritas"],"address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"sameAs":["https://www.instagram.com/paq_luis.ba/","https://www.rappi.com.ar/restaurantes/274929-paq-luis?brand-id=110060","https://www.pedidosya.com.ar/restaurantes/buenos-aires/paq-luis-3037c0ed-1c19-48d4-b548-aa9473976080-menu?origin=shop_list","https://meli.la/2yx8gW6"]}
 </script>
@@ -306,12 +275,6 @@ var OTROS_CANALES = [
 var INSTAGRAM_URL = "https://www.instagram.com/paq_luis.ba/";
 var RESENAS_URL = "https://g.page/r/CSUg1zh61yb_EAI/review";
 
-/* Medición. Cuando tengas el dominio, pegá tus códigos acá. Mientras estén vacíos no se carga nada.
-   GA4_ID: el ID de medición de Google Analytics, por ejemplo "G-ABC123XYZ9"
-   PIXEL_ID: el ID del Meta Pixel, solo números, por ejemplo "123456789012345" */
-var GA4_ID = "";
-var PIXEL_ID = "";
-
 /* Sección "Próximamente Club" (apagada por ahora). Para mostrarla de nuevo, poné true. */
 var MOSTRAR_CLUB = false;
 /* Sección "Próximamente" */
@@ -440,39 +403,6 @@ document.querySelectorAll("[data-ig]").forEach(function(a){ a.href = INSTAGRAM_U
 document.querySelectorAll("[data-resena]").forEach(function(a){ a.href = RESENAS_URL; });
 if (MOSTRAR_CLUB) { $("club").hidden = false; }
 
-/* ---- Medición (solo se activa si pegaste los códigos de arriba) ---- */
-var herramientas = [];
-if (GA4_ID) {
-  var gs = document.createElement("script"); gs.async = true;
-  gs.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA4_ID);
-  document.head.appendChild(gs);
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function(){ window.dataLayer.push(arguments); };
-  gtag("js", new Date()); gtag("config", GA4_ID);
-  herramientas.push("Google Analytics");
-}
-if (PIXEL_ID) {
-  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
-  fbq("init", PIXEL_ID); fbq("track", "PageView");
-  herramientas.push("Meta");
-}
-if (herramientas.length) {
-  var pv = $("privacidad");
-  pv.textContent = "Usamos " + herramientas.join(" y ") + " para medir cuántas personas visitan la página. En esta página no te pedimos datos personales.";
-  pv.hidden = false;
-}
-/* Mide los clics importantes: WhatsApp, Instagram, delivery y reseñas */
-document.addEventListener("click", function(e){
-  var a = e.target.closest ? e.target.closest("a") : null; if (!a || !a.href) return;
-  var h = a.href, t = "";
-  if (h.indexOf("wa.me") > -1) t = "whatsapp";
-  else if (h.indexOf("instagram.com") > -1) t = "instagram";
-  else if (h.indexOf("rappi") > -1 || h.indexOf("pedidosya") > -1 || h.indexOf("meli.la") > -1) t = "delivery";
-  else if (h.indexOf("g.page") > -1) t = "resena";
-  if (!t) return;
-  if (window.gtag) gtag("event", "click_" + t, { link_url: h });
-  if (window.fbq && t === "whatsapp") fbq("track", "Contact");
-});
 </script>
 </body>
 </html>
