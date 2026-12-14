@@ -1,0 +1,4 @@
+# GitHub Pages runs Jekyll on every push. Files listed here stay in the repo but are NOT published.
+exclude:
+  - AGENTS.md
+  - README.md
